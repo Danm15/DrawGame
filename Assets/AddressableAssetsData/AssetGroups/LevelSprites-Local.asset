@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: LevelSprites-Local
+  m_EditorClassIdentifier: 
+  m_GroupName: LevelSprites-Local
+  m_GUID: fe995368fd00446129d092cf236a3ff3
+  m_SerializeEntries:
+  - m_GUID: 605dcc5d331804f7ebbb0062709d8ae2
+    m_Address: level_sprites_atlas
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: ef2092273fe7a4e96a8f06fba4248de6, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 649dfc5fc90a143efbd331bbe25fb9ad, type: 2}
+    - {fileID: 11400000, guid: cd797ecc953a44ab097e0dd09809421e, type: 2}

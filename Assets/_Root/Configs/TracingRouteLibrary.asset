@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9132ba7849e94557b70abc431e3afc96, type: 3}
+  m_Name: TracingRouteLibrary
+  m_EditorClassIdentifier: 
+  _shapes:
+  - <SpriteId>k__BackingField: letter_a
+    <Type>k__BackingField: 0
+    _strokes:
+    - <NormalizedStart>k__BackingField: {x: 0.5, y: 0.92}
+      <NormalizedEnd>k__BackingField: {x: 0.145, y: 0.1}
+      <NormalizedCenter>k__BackingField: {x: 0, y: 0}
+      <NormalizedRadius>k__BackingField: 0
+      <StartAngleDegrees>k__BackingField: 0
+      <SweepAngleDegrees>k__BackingField: 0
+      <Clockwise>k__BackingField: 0
+    - <NormalizedStart>k__BackingField: {x: 0.51, y: 0.92}
+      <NormalizedEnd>k__BackingField: {x: 0.855, y: 0.1}
+      <NormalizedCenter>k__BackingField: {x: 0, y: 0}
+      <NormalizedRadius>k__BackingField: 0
+      <StartAngleDegrees>k__BackingField: 0
+      <SweepAngleDegrees>k__BackingField: 0
+      <Clockwise>k__BackingField: 0
+    - <NormalizedStart>k__BackingField: {x: 0.25, y: 0.28}
+      <NormalizedEnd>k__BackingField: {x: 0.75, y: 0.28}
+      <NormalizedCenter>k__BackingField: {x: 0, y: 0}
+      <NormalizedRadius>k__BackingField: 0
+      <StartAngleDegrees>k__BackingField: 0
+      <SweepAngleDegrees>k__BackingField: 0
+      <Clockwise>k__BackingField: 0
+    _trailWidth: 165
+    _trailPointCount: 40
+  - <SpriteId>k__BackingField: number_1
+    <Type>k__BackingField: 0
+    _strokes:
+    - <NormalizedStart>k__BackingField: {x: 0.355, y: 0.655}
+      <NormalizedEnd>k__BackingField: {x: 0.64, y: 0.9}
+      <NormalizedCenter>k__BackingField: {x: 0, y: 0}
+      <NormalizedRadius>k__BackingField: 0
+      <StartAngleDegrees>k__BackingField: 0
+      <SweepAngleDegrees>k__BackingField: 0
+      <Clockwise>k__BackingField: 0
+    - <NormalizedStart>k__BackingField: {x: 0.65, y: 0.9}
+      <NormalizedEnd>k__BackingField: {x: 0.64, y: 0.1}
+      <NormalizedCenter>k__BackingField: {x: 0, y: 0}
+      <NormalizedRadius>k__BackingField: 0
+      <StartAngleDegrees>k__BackingField: 0
+      <SweepAngleDegrees>k__BackingField: 0
+      <Clockwise>k__BackingField: 0
+    _trailWidth: 165
+    _trailPointCount: 40
+  - <SpriteId>k__BackingField: shape_circle
+    <Type>k__BackingField: 1
+    _strokes:
+    - <NormalizedStart>k__BackingField: {x: 0, y: 0}
+      <NormalizedEnd>k__BackingField: {x: 0, y: 0}
+      <NormalizedCenter>k__BackingField: {x: 0.5, y: 0.5}
+      <NormalizedRadius>k__BackingField: 0.445
+      <StartAngleDegrees>k__BackingField: 180
+      <SweepAngleDegrees>k__BackingField: 360
+      <Clockwise>k__BackingField: 1
+    _trailWidth: 82
+    _trailPointCount: 120

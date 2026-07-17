@@ -1,0 +1,436 @@
+{
+  "categories": [
+    {
+      "id": "trace_letters",
+      "title": "Trace letters",
+      "levels": [
+        {
+          "id": "letters_red",
+          "number": 1,
+          "spriteId": "letter_a",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "letters_orange",
+          "number": 2,
+          "spriteId": "letter_a",
+          "color": "#FF9500"
+        },
+        {
+          "id": "letters_yellow",
+          "number": 3,
+          "spriteId": "letter_a",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "letters_green",
+          "number": 4,
+          "spriteId": "letter_a",
+          "color": "#34C759"
+        },
+        {
+          "id": "letters_cyan",
+          "number": 5,
+          "spriteId": "letter_a",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "letters_blue",
+          "number": 6,
+          "spriteId": "letter_a",
+          "color": "#06019F"
+        },
+        {
+          "id": "letters_violet",
+          "number": 7,
+          "spriteId": "letter_a",
+          "color": "#560082"
+        }
+      ]
+    },
+    {
+      "id": "trace_numbers",
+      "title": "Trace numbers",
+      "levels": [
+        {
+          "id": "numbers_red",
+          "number": 1,
+          "spriteId": "number_1",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "numbers_orange",
+          "number": 2,
+          "spriteId": "number_1",
+          "color": "#FF9500"
+        },
+        {
+          "id": "numbers_yellow",
+          "number": 3,
+          "spriteId": "number_1",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "numbers_green",
+          "number": 4,
+          "spriteId": "number_1",
+          "color": "#34C759"
+        },
+        {
+          "id": "numbers_cyan",
+          "number": 5,
+          "spriteId": "number_1",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "numbers_blue",
+          "number": 6,
+          "spriteId": "number_1",
+          "color": "#06019F"
+        },
+        {
+          "id": "numbers_violet",
+          "number": 7,
+          "spriteId": "number_1",
+          "color": "#560082"
+        }
+      ]
+    },
+    {
+      "id": "trace_shapes",
+      "title": "Trace shapes",
+      "levels": [
+        {
+          "id": "shapes_red",
+          "number": 1,
+          "spriteId": "shape_circle",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "shapes_orange",
+          "number": 2,
+          "spriteId": "shape_circle",
+          "color": "#FF9500"
+        },
+        {
+          "id": "shapes_yellow",
+          "number": 3,
+          "spriteId": "shape_circle",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "shapes_green",
+          "number": 4,
+          "spriteId": "shape_circle",
+          "color": "#34C759"
+        },
+        {
+          "id": "shapes_cyan",
+          "number": 5,
+          "spriteId": "shape_circle",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "shapes_blue",
+          "number": 6,
+          "spriteId": "shape_circle",
+          "color": "#06019F"
+        },
+        {
+          "id": "shapes_violet",
+          "number": 7,
+          "spriteId": "shape_circle",
+          "color": "#560082"
+        }
+      ]
+    },
+    {
+      "id": "trace_letters1",
+      "title": "Trace letters",
+      "levels": [
+        {
+          "id": "letters_red1",
+          "number": 1,
+          "spriteId": "letter_a",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "letters_orange1",
+          "number": 2,
+          "spriteId": "letter_a",
+          "color": "#FF9500"
+        },
+        {
+          "id": "letters_yellow1",
+          "number": 3,
+          "spriteId": "letter_a",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "letters_green1",
+          "number": 4,
+          "spriteId": "letter_a",
+          "color": "#34C759"
+        },
+        {
+          "id": "letters_cyan1",
+          "number": 5,
+          "spriteId": "letter_a",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "letters_blue1",
+          "number": 6,
+          "spriteId": "letter_a",
+          "color": "#06019F"
+        },
+        {
+          "id": "letters_violet1",
+          "number": 7,
+          "spriteId": "letter_a",
+          "color": "#560082"
+        }
+      ]
+    },
+    {
+      "id": "trace_numbers1",
+      "title": "Trace numbers",
+      "levels": [
+        {
+          "id": "numbers_red1",
+          "number": 1,
+          "spriteId": "number_1",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "numbers_orange1",
+          "number": 2,
+          "spriteId": "number_1",
+          "color": "#FF9500"
+        },
+        {
+          "id": "numbers_yellow1",
+          "number": 3,
+          "spriteId": "number_1",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "numbers_green1",
+          "number": 4,
+          "spriteId": "number_1",
+          "color": "#34C759"
+        },
+        {
+          "id": "numbers_cyan1",
+          "number": 5,
+          "spriteId": "number_1",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "numbers_blue1",
+          "number": 6,
+          "spriteId": "number_1",
+          "color": "#06019F"
+        },
+        {
+          "id": "numbers_violet1",
+          "number": 7,
+          "spriteId": "number_1",
+          "color": "#560082"
+        }
+      ]
+    },
+    {
+      "id": "trace_shapes1",
+      "title": "Trace shapes",
+      "levels": [
+        {
+          "id": "shapes_red1",
+          "number": 1,
+          "spriteId": "shape_circle",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "shapes_orange1",
+          "number": 2,
+          "spriteId": "shape_circle",
+          "color": "#FF9500"
+        },
+        {
+          "id": "shapes_yellow1",
+          "number": 3,
+          "spriteId": "shape_circle",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "shapes_green1",
+          "number": 4,
+          "spriteId": "shape_circle",
+          "color": "#34C759"
+        },
+        {
+          "id": "shapes_cyan1",
+          "number": 5,
+          "spriteId": "shape_circle",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "shapes_blue1",
+          "number": 6,
+          "spriteId": "shape_circle",
+          "color": "#06019F"
+        },
+        {
+          "id": "shapes_violet1",
+          "number": 7,
+          "spriteId": "shape_circle",
+          "color": "#560082"
+        }
+      ]
+    },
+    {
+      "id": "trace_letters2",
+      "title": "Trace letters",
+      "levels": [
+        {
+          "id": "letters_red2",
+          "number": 1,
+          "spriteId": "letter_a",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "letters_orange2",
+          "number": 2,
+          "spriteId": "letter_a",
+          "color": "#FF9500"
+        },
+        {
+          "id": "letters_yellow2",
+          "number": 3,
+          "spriteId": "letter_a",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "letters_green2",
+          "number": 4,
+          "spriteId": "letter_a",
+          "color": "#34C759"
+        },
+        {
+          "id": "letters_cyan2",
+          "number": 5,
+          "spriteId": "letter_a",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "letters_blue2",
+          "number": 6,
+          "spriteId": "letter_a",
+          "color": "#06019F"
+        },
+        {
+          "id": "letters_violet2",
+          "number": 7,
+          "spriteId": "letter_a",
+          "color": "#560082"
+        }
+      ]
+    },
+    {
+      "id": "trace_numbers2",
+      "title": "Trace numbers",
+      "levels": [
+        {
+          "id": "numbers_red2",
+          "number": 1,
+          "spriteId": "number_1",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "numbers_orange2",
+          "number": 2,
+          "spriteId": "number_1",
+          "color": "#FF9500"
+        },
+        {
+          "id": "numbers_yellow2",
+          "number": 3,
+          "spriteId": "number_1",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "numbers_green2",
+          "number": 4,
+          "spriteId": "number_1",
+          "color": "#34C759"
+        },
+        {
+          "id": "numbers_cyan2",
+          "number": 5,
+          "spriteId": "number_1",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "numbers_blue2",
+          "number": 6,
+          "spriteId": "number_1",
+          "color": "#06019F"
+        },
+        {
+          "id": "numbers_violet2",
+          "number": 7,
+          "spriteId": "number_1",
+          "color": "#560082"
+        }
+      ]
+    },
+    {
+      "id": "trace_shapes2",
+      "title": "Trace shapes",
+      "levels": [
+        {
+          "id": "shapes_red2",
+          "number": 1,
+          "spriteId": "shape_circle",
+          "color": "#FF3B30"
+        },
+        {
+          "id": "shapes_orange2",
+          "number": 2,
+          "spriteId": "shape_circle",
+          "color": "#FF9500"
+        },
+        {
+          "id": "shapes_yellow2",
+          "number": 3,
+          "spriteId": "shape_circle",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "shapes_green2",
+          "number": 4,
+          "spriteId": "shape_circle",
+          "color": "#34C759"
+        },
+        {
+          "id": "shapes_cyan2",
+          "number": 5,
+          "spriteId": "shape_circle",
+          "color": "#32ADE6"
+        },
+        {
+          "id": "shapes_blue2",
+          "number": 6,
+          "spriteId": "shape_circle",
+          "color": "#06019F"
+        },
+        {
+          "id": "shapes_violet2",
+          "number": 7,
+          "spriteId": "shape_circle",
+          "color": "#560082"
+        }
+      ]
+    }
+  ]
+}

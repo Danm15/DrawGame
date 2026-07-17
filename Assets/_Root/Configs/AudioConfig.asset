@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e954b34ed234f15a047011d92de8c55, type: 3}
+  m_Name: AudioConfig
+  m_EditorClassIdentifier: 
+  _sounds:
+  - _id: 0
+    _clip: {fileID: 8300000, guid: 49dd9a4561b0f4520afb22295c55e344, type: 3}
+    _volume: 0.2
+  - _id: 1
+    _clip: {fileID: 8300000, guid: 7c6a2f58889a546a6a872d3556e90a57, type: 3}
+    _volume: 0.2
+  - _id: 2
+    _clip: {fileID: 8300000, guid: 7b116a52d6da14b0d8d6bad125a0b74f, type: 3}
+    _volume: 0.2
+  _categorySounds:
+  - _categoryId: trace_letters
+    _clip: {fileID: 8300000, guid: 3fc748fd758854ee9bfe94fe27f15b8f, type: 3}
+    _volume: 0.2
+  - _categoryId: trace_numbers
+    _clip: {fileID: 8300000, guid: 025e9845a661d40518804ec375693dfc, type: 3}
+    _volume: 0.2
+  - _categoryId: trace_numbers1
+    _clip: {fileID: 8300000, guid: 025e9845a661d40518804ec375693dfc, type: 3}
+    _volume: 0.2
+  - _categoryId: trace_letters1
+    _clip: {fileID: 8300000, guid: 3fc748fd758854ee9bfe94fe27f15b8f, type: 3}
+    _volume: 0.2
+  - _categoryId: trace_letters2
+    _clip: {fileID: 8300000, guid: 3fc748fd758854ee9bfe94fe27f15b8f, type: 3}
+    _volume: 0.2
+  - _categoryId: trace_numbers2
+    _clip: {fileID: 8300000, guid: 025e9845a661d40518804ec375693dfc, type: 3}
+    _volume: 0.2
+  - _categoryId: trace_shapes
+    _clip: {fileID: 8300000, guid: 025e9845a661d40518804ec375693dfc, type: 3}
+    _volume: 0.2
+  - _categoryId: trace_shapes1
+    _clip: {fileID: 8300000, guid: 025e9845a661d40518804ec375693dfc, type: 3}
+    _volume: 0.2
+  - _categoryId: trace_shapes2
+    _clip: {fileID: 8300000, guid: 025e9845a661d40518804ec375693dfc, type: 3}
+    _volume: 0.2
